@@ -1,0 +1,12 @@
+.lab-data/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/source/
+/local-source/
+*.npz
+*.safetensors
+*.gguf
+*.log
